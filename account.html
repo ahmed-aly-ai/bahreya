@@ -1,1 +1,54 @@
-account.html
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>حجوزاتي | بحريّة</title>
+<meta name="description" content="صفحة حسابك في بحريّة — حجوزاتك المحفوظة على الجهاز.">
+<meta name="theme-color" content="#050a18">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050a18'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%232ee6c5' stroke-width='2'/%3E%3Cpath d='M14 38c6 4 12 4 18 0s12-4 18 0' fill='none' stroke='%23c9a961' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body class="auth-body">
+<div class="auth-wrap" style="min-height:100svh">
+
+  <header class="acct-head">
+    <a class="brand" href="index.html" style="gap:.5rem">
+      <span class="brand-mark" style="border-color:rgba(46,230,197,.5);color:#8ff5e5">ب</span>
+      <span class="brand-txt" style="font-size:1.05rem">بحريّة</span>
+    </a>
+    <div style="display:flex;gap:.5rem;align-items:center">
+      <a class="btn btn-line btn-sm" href="index.html#reserve">حجز جديد</a>
+      <button class="btn btn-line btn-sm" type="button" id="logoutBtn">خروج</button>
+    </div>
+  </header>
+
+  <main class="acct-main">
+    <div class="acct-hello">
+      <h1>أهلًا <span id="acctName">بيك</span> 👋</h1>
+      <p id="acctEmail" dir="ltr" style="text-align:start"></p>
+    </div>
+
+    <div class="acct-stats">
+      <div class="acct-stat"><b id="statCount">٠</b><span>حجز محفوظ</span></div>
+      <div class="acct-stat"><b id="statNext">—</b><span>أقرب حجز</span></div>
+      <div class="acct-stat"><b>بحريّة</b><span>عضو من</span></div>
+    </div>
+
+    <h2 style="font-size:1.2rem;margin:0 0 .9rem">حجوزاتك</h2>
+    <div id="bookings"></div>
+
+    <div class="auth-note" style="margin-top:1.2rem">
+      <b>نموذج تجريبي (Demo):</b> الحجوزات اللي بتظهر هنا محفوظة في متصفحك إنت بس، ومفيش سيرفر بيستقبلها.
+      لو مسحت بيانات المتصفح هتتمسح. الحجز الفعلي بيتبعت للمطعم على واتساب.
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
